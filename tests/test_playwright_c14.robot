@@ -25,7 +25,7 @@ Add ToDo And Mark Same ToDo
 
 *** Keywords ***
 Suite Setup 
-    New Browser    browser=chromium    headless=False
+    New Browser    browser=chromium    headless=True
 
 Test Setup
     New Context    viewport={'width': 800, 'height': 800}
